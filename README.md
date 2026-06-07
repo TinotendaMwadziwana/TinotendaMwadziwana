@@ -1,5 +1,3 @@
-# Tinotenda-Mwadziwana
-
 # Hi, I'm Tinotenda Mwadziwana
 
 CISA Certified | IT Audit & Technology Risk Professional | MS Cybersecurity
